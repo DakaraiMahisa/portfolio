@@ -1,3 +1,69 @@
 @import "tailwindcss";
 
 @custom-variant dark (&:where(.dark, .dark *));
+
+/* RoleNexa visual animations */
+
+@keyframes rolenexa-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes rolenexa-pulse {
+  0%,
+  100% {
+    opacity: 0.5;
+    box-shadow: 0 0 0 0 rgb(167 139 250 / 0%);
+  }
+
+  50% {
+    opacity: 1;
+    box-shadow: 0 0 12px 3px rgb(167 139 250 / 25%);
+  }
+}
+
+@keyframes rolenexa-progress {
+  0% {
+    width: 15%;
+  }
+
+  60% {
+    width: 85%;
+  }
+
+  100% {
+    width: 15%;
+  }
+}
+
+.rn-float {
+  animation: rolenexa-float 4s ease-in-out infinite;
+}
+
+.rn-float-delayed {
+  animation: rolenexa-float 4.5s ease-in-out infinite;
+  animation-delay: -2s;
+}
+
+.rn-pulse {
+  animation: rolenexa-pulse 2s ease-in-out infinite;
+}
+
+.rn-progress {
+  animation: rolenexa-progress 3s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rn-float,
+  .rn-float-delayed,
+  .rn-pulse,
+  .rn-progress {
+    animation: none;
+  }
+}

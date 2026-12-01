@@ -2,22 +2,24 @@ import { StyleSheet } from "@react-pdf/renderer";
 
 export const styles = StyleSheet.create({
   page: {
-    padding: 24,
+    paddingTop: 20,
+    paddingBottom: 20,
+    paddingHorizontal: 24,
     fontFamily: "Helvetica",
-    fontSize: 10,
+    fontSize: 9,
     color: "#334155",
-    lineHeight: 1.5,
+    lineHeight: 1.3,
   },
 
   content: {
     flexDirection: "row",
-    marginTop: 18,
-    gap: 20,
+    marginTop: 12,
+    gap: 16,
   },
 
   sidebar: {
     width: "32%",
-    paddingRight: 10,
+    paddingRight: 8,
   },
 
   main: {
@@ -25,26 +27,28 @@ export const styles = StyleSheet.create({
   },
 
   section: {
-    marginBottom: 16,
+    marginBottom: 10,
   },
 
   heading: {
-    fontSize: 14,
+    fontSize: 12,
     fontWeight: "bold",
-    marginBottom: 6,
+    marginBottom: 4,
     paddingBottom: 2,
     borderBottomWidth: 1,
     borderBottomColor: "#CBD5E1",
   },
 
   text: {
-    fontSize: 10,
+    fontSize: 9,
     color: "#475569",
+    lineHeight: 1.3,
   },
 
   small: {
-    fontSize: 9,
+    fontSize: 8,
     color: "#64748B",
+    lineHeight: 1.2,
   },
 
   bold: {

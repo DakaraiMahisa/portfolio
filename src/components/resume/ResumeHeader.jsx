@@ -60,8 +60,9 @@ export default function ResumeHeader() {
           </p>
 
           <p className="mt-1 text-xs leading-5 text-slate-600">
-            Java Backend Developer specializing in Spring Boot, React,
-            PostgreSQL and enterprise application development.
+            Building secure backend systems and production-deployed applications
+            using Spring Boot, React, and Google Gemini. Experienced in REST API
+            development, database engineering, and cloud deployment.
           </p>
 
           {/* Contact Grid */}

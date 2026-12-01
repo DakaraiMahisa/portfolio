@@ -97,6 +97,130 @@ function ProjectImage({ imageUrl, title, className = "" }) {
   );
 }
 
+function RoleNexaVisual({ project }) {
+  return (
+    <div className="rolenexa-visual relative isolate flex min-h-140 h-full flex-col justify-between overflow-hidden rounded-l-3xl bg-[#0c1428] pt-14 px-5 pb-5 sm:pt-14 sm:px-7 sm:pb-7">
+      {/* Background atmosphere */}
+      <div className="absolute -top-20 -left-16 w-64 h-64 rounded-full bg-indigo-600/20 blur-[90px] pointer-events-none" />
+      <div className="absolute -bottom-20 -right-16 w-64 h-64 rounded-full bg-violet-600/20 blur-[90px] pointer-events-none" />
+
+      {/* Background connection line */}
+      <div className="absolute left-1/2 top-16 bottom-16 -translate-x-1/2 w-px bg-linear-to-b from-transparent via-indigo-400/30 to-transparent" />
+
+      {/* TOP: Resume intelligence */}
+      <div className="relative z-10 flex items-center justify-between gap-3">
+        <div className="rn-float flex items-center gap-3 rounded-2xl border border-white/10 bg-slate-900/90 backdrop-blur-xl p-3 shadow-xl">
+          <div className="w-10 h-10 rounded-xl bg-indigo-500/20 flex items-center justify-center text-xl">
+            📄
+          </div>
+
+          <div>
+            <p className="text-white text-xs font-bold">Resume intelligence</p>
+            <p className="text-slate-400 text-[10px]">
+              Extracting candidate insights
+            </p>
+            <div className="mt-2 w-28 h-1 rounded-full bg-slate-700 overflow-hidden">
+              <div className="rn-progress h-full rounded-full bg-indigo-400" />
+            </div>
+          </div>
+        </div>
+
+        <div className="rn-float-delayed hidden sm:flex items-center gap-2 rounded-full border border-violet-400/20 bg-violet-500/10 px-3 py-2">
+          <span className="rn-pulse w-2 h-2 rounded-full bg-violet-400" />
+          <span className="text-violet-300 text-[10px] font-bold">
+            GOOGLE GEMINI AI
+          </span>
+        </div>
+      </div>
+
+      {/* CENTRE: Actual product dashboard */}
+      <div className="relative z-10 flex flex-1 min-h-55 items-center justify-center py-5">
+        <div className="absolute inset-x-4 top-1/2 -translate-y-1/2 h-40 bg-indigo-500/10 blur-[70px] rounded-full" />
+
+        <div className="relative w-full rounded-xl border border-white/15 bg-white/5 p-1.5 shadow-2xl shadow-black/40 transition-transform duration-700 hover:scale-[1.02]">
+          <div className="overflow-hidden rounded-lg bg-white">
+            <ProjectImage
+              imageUrl={project.imageUrl}
+              title={project.title}
+              className="w-full h-52.5 sm:h-61.25 object-contain"
+            />
+          </div>
+
+          <div className="absolute -bottom-3 -right-3 rounded-lg border border-indigo-400/30 bg-[#171e36] px-3 py-2 shadow-xl">
+            <p className="text-[9px] text-indigo-300 font-bold uppercase tracking-wider">
+              Powered by
+            </p>
+            <p className="text-xs text-white font-black">RoleNexa AI ✨</p>
+          </div>
+        </div>
+      </div>
+
+      {/* BOTTOM: Job matching and resume creation */}
+      <div className="relative z-10 grid grid-cols-2 gap-3">
+        {/* Job matching */}
+        <div className="rn-float-delayed rounded-2xl border border-emerald-400/20 bg-slate-900/90 backdrop-blur-xl p-3 shadow-xl">
+          <div className="flex items-center gap-2 mb-3">
+            <span className="text-emerald-400">✦</span>
+            <p className="text-white text-[11px] font-bold">Job matching</p>
+          </div>
+
+          <div className="flex flex-wrap gap-1.5">
+            {["Java", "Spring Boot", "SQL"].map((skill) => (
+              <span
+                key={skill}
+                className="rounded-md bg-emerald-500/10 border border-emerald-400/20 px-2 py-1 text-[9px] text-emerald-300"
+              >
+                ✓ {skill}
+              </span>
+            ))}
+          </div>
+
+          <p className="text-slate-400 text-[9px] mt-3">
+            Evidence-backed skill matching
+          </p>
+        </div>
+
+        {/* Resume generation */}
+        <div className="rn-float rounded-2xl border border-indigo-400/20 bg-slate-900/90 backdrop-blur-xl p-3 shadow-xl">
+          <div className="flex items-center gap-2 mb-3">
+            <span className="text-indigo-400">✧</span>
+            <p className="text-white text-[11px] font-bold">Resume builder</p>
+          </div>
+
+          <div className="flex items-center gap-2">
+            <div className="w-9 h-11 rounded-md bg-white flex flex-col justify-center gap-1 p-1.5">
+              <div className="w-full h-1 bg-indigo-400 rounded" />
+              <div className="w-3/4 h-1 bg-slate-300 rounded" />
+              <div className="w-full h-1 bg-slate-200 rounded" />
+              <div className="w-2/3 h-1 bg-slate-200 rounded" />
+            </div>
+
+            <div>
+              <p className="text-white text-[10px] font-bold">
+                Professional CV
+              </p>
+              <p className="text-indigo-300 text-[9px] mt-1">PDF generation</p>
+            </div>
+          </div>
+
+          <p className="text-slate-400 text-[9px] mt-3">
+            Build. Review. Download.
+          </p>
+        </div>
+      </div>
+
+      {/* Bottom branding */}
+      <div className="relative z-10 flex items-center justify-center gap-2 mt-5">
+        <span className="w-5 h-px bg-indigo-400/50" />
+        <p className="text-[9px] text-slate-500 font-bold uppercase tracking-[0.25em]">
+          Understand your fit. Build your future.
+        </p>
+        <span className="w-5 h-px bg-indigo-400/50" />
+      </div>
+    </div>
+  );
+}
+
 // ── FEATURED PROJECT CARD (big card at top) ──────────────────
 function FeaturedCard({ project, onWatchVideo }) {
   return (
@@ -110,18 +234,30 @@ function FeaturedCard({ project, onWatchVideo }) {
 
       <div className="grid lg:grid-cols-2">
         {/* Left — image */}
-        <div className="relative h-64 lg:h-auto min-h-70 overflow-hidden">
-          <ProjectImage
-            imageUrl={project.imageUrl}
-            title={project.title}
-            className="w-full h-full group-hover:scale-105 transition-transform duration-700"
-          />
+
+        {/* Left — animated project showcase */}
+        <div
+          className={`relative overflow-hidden ${
+            project.visual === "rolenexa"
+              ? "min-h-140 lg:min-h-full"
+              : "h-64 lg:h-auto min-h-70"
+          }`}
+        >
+          {project.visual === "rolenexa" ? (
+            <RoleNexaVisual project={project} />
+          ) : (
+            <ProjectImage
+              imageUrl={project.imageUrl}
+              title={project.title}
+              className="w-full h-full group-hover:scale-105 transition-transform duration-700"
+            />
+          )}
 
           {/* Video play button overlay */}
           {project.videoUrl && (
             <button
               onClick={() => onWatchVideo(project)}
-              className="absolute inset-0 flex items-center justify-center bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+              className="absolute inset-0 z-20 flex items-center justify-center bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300"
               aria-label="Watch demo video"
             >
               <div className="w-16 h-16 flex items-center justify-center rounded-full bg-white/90 shadow-xl hover:scale-110 transition-transform">
@@ -130,8 +266,8 @@ function FeaturedCard({ project, onWatchVideo }) {
             </button>
           )}
 
-          {/* No video placeholder */}
-          {!project.videoUrl && (
+          {/* Demo placeholder for projects without a custom visual */}
+          {!project.videoUrl && project.visual !== "rolenexa" && (
             <div className="absolute bottom-4 left-4 px-3 py-1.5 rounded-full bg-black/50 backdrop-blur-sm text-white text-[10px] font-bold uppercase tracking-wider">
               📹 Demo Coming Soon
             </div>

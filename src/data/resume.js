@@ -30,7 +30,7 @@ export const RESUME = {
     title: "Professional Summary",
 
     content:
-      "Electronics and Communication Engineering student specializing in Java backend development. Skilled in Spring Boot, React, PostgreSQL, Docker, and enterprise application development, with a strong interest in building scalable, secure, and maintainable software solutions.",
+      "Electronics and Communication Engineering student focused on Java backend and full-stack development. Experienced in building secure REST APIs and scalable applications using Spring Boot, React, and relational databases. Developed and deployed an AI-powered career platform integrating Google Gemini, with practical experience in Docker, CI/CD, and cloud infrastructure. Passionate about engineering reliable, maintainable software solutions.",
   },
 
   education: {
@@ -58,9 +58,9 @@ export const RESUME = {
       location: "Remote",
 
       achievements: [
-        "Built a Task Reminder Web Application using Spring Boot, Spring MVC, and Thymeleaf.",
-        "Implemented CRUD operations, business logic, and MySQL data persistence.",
-        "Applied the Model-View-Controller (MVC) architecture and industry-standard software development practices.",
+        "Developed a Task Reminder web application using Java, Spring Boot, Spring MVC, Thymeleaf, and MySQL.",
+        "Implemented CRUD functionality, application business logic, and persistent data storage.",
+        "Applied the MVC architectural pattern and structured backend development practices to build a maintainable web application.",
       ],
     },
   ],
@@ -95,11 +95,8 @@ export const RESUME = {
   projects: [
     {
       title: "StockPilot – SME Business Management Platform",
-
       status: "Ongoing",
-
       duration: "2026",
-
       github: "https://github.com/DakaraiMahisa/stockpilotbackend",
 
       technologies: [
@@ -114,56 +111,43 @@ export const RESUME = {
       ],
 
       description:
-        "Developing a multi-tenant enterprise platform for inventory, sales, user management, taxation, and business operations.",
+        "Building a multi-tenant platform for inventory, sales, and business operations.",
 
       highlights: [
-        "Built a modular multi-tenant enterprise architecture.",
+        "Designed a modular architecture supporting multiple businesses and secure tenant isolation.",
         "Implemented JWT authentication, RBAC, and refresh token rotation.",
-        "Integrated PostgreSQL, Redis, RabbitMQ, Docker, and Flyway.",
+        "Integrated PostgreSQL, Redis, RabbitMQ, and Flyway for data management and infrastructure.",
       ],
     },
 
     {
-      title: "Task Reminder Application",
+      title: "RoleNexa – AI Resume Analyzer",
+      status: "Deployed",
+      duration: "2026",
+      github: "https://github.com/DakaraiMahisa/ai-resume-analyzer",
 
-      status: "Completed",
-
-      duration: "2025",
-
-      github: "https://github.com/DakaraiMahisa/task-reminder-app",
-
-      technologies: ["Java", "Spring Boot", "Spring MVC", "Thymeleaf", "MySQL"],
+      technologies: [
+        "Java",
+        "Spring Boot",
+        "Spring Security",
+        "React",
+        "TypeScript",
+        "MySQL",
+        "Google Gemini",
+        "Docker",
+        "Nginx",
+      ],
 
       description:
-        "A Spring MVC web application for task scheduling and automated email reminders.",
+        "Production-deployed AI career platform for resume analysis, job matching, and tailored resume generation.",
 
       highlights: [
-        "Built a Spring MVC and Thymeleaf web application.",
-        "Implemented email reminders using Spring Mail.",
-        "Designed CRUD functionality with MySQL persistence.",
+        "Integrated Google Gemini for resume analysis and semantic embeddings.",
+        "Developed explainable ATS scoring and semantic job matching.",
+        "Implemented AI-assisted resume generation, editing, and PDF export.",
+        "Deployed the full-stack application using Docker and Nginx.",
       ],
     },
-
-    /*{
-      title: "Task Tracker",
-
-      status: "Completed",
-
-      duration: "2025",
-
-      github: "https://github.com/DakaraiMahisa/tasktracker",
-
-      technologies: ["Java", "Spring Boot", "Docker", "Kubernetes"],
-
-      description:
-        "Task management application developed while learning containerization and orchestration.",
-
-      highlights: [
-        "Implemented authentication and task management.",
-        "Containerized the application using Docker.",
-        "Deployed with Kubernetes for learning orchestration.",
-      ],
-    },*/
   ],
 
   certifications: {
@@ -193,27 +177,5 @@ export const RESUME = {
         },
       ],
     },
-
-    /*electronics: {
-      title: "Electronics & Embedded Systems",
-
-      items: [
-        {
-          title: "Introduction to Industry 4.0 and Industrial IoT",
-          issuer: "NPTEL",
-          year: "2025",
-        },
-        {
-          title: "Remote Sensing and Digital Image Analysis",
-          issuer: "Indian Space Research Organisation (ISRO)",
-          year: "2025",
-        },
-        {
-          title: "VLSI Internship",
-          issuer: "Punchum Semicon",
-          year: "2025",
-        },
-      ],
-    }*/
   },
 };
